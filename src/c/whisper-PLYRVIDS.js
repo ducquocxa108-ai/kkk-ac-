@@ -1,0 +1,2 @@
+import{supabase}from"chunk-RCTK5BCQ.js";async function sendWhisper(k,text){let{data,error}=await supabase.rpc("p2d_gui_truyen_am",{p_k:k,p_noi_dung:text});if(error)throw error;return data}async function readWhispers(after=0){let{data,error}=await supabase.rpc("p2d_doc_truyen_am",{p_sau:after});if(error)throw error;return data||[]}async function markWhispers(k){let{error}=await supabase.rpc("p2d_da_doc_truyen_am",{p_k:k});if(error)throw error}export{markWhispers,readWhispers,sendWhisper};
+//# sourceMappingURL=whisper-PLYRVIDS.js.map

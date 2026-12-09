@@ -1,0 +1,2 @@
+import{arenaBox,arenaGuard,arenaHeads,goArena,isArena,leaveArena,mangHit,mangOn,nearestHead,onMangBoard,spawnMang,tickMang,updateMang}from"chunk-LLRX6DPN.js";import"chunk-HHKZKQJW.js";import"chunk-RCADSBHN.js";import"chunk-DAPKCH3X.js";import"chunk-UMB6IR4S.js";import"chunk-EM5ZD5CP.js";import"chunk-JZIP3DA6.js";export{arenaBox,arenaGuard,arenaHeads,goArena,isArena,leaveArena,mangHit,mangOn,nearestHead,onMangBoard,spawnMang,tickMang,updateMang};
+//# sourceMappingURL=thien-mang-4PD447G3.js.map

@@ -1,0 +1,2 @@
+import{supabase}from"chunk-RCTK5BCQ.js";var code=e=>(e?.message||"").match(/[a-z_]+/)?.[0]||"net";async function rpc(fn,args){let{data,error}=await supabase.rpc(fn,args);if(error)throw new Error(code(error));return data}var daoLuState=()=>rpc("p2d_dao_lu_tt"),daoLuInvite=k=>rpc("p2d_dao_lu_moi",{p_k:k}),daoLuCancel=k=>rpc("p2d_dao_lu_huy",{p_k:k}),daoLuGift=(loai,mon)=>rpc("p2d_dl_tang2",{p_loai:loai,p_mon:mon});export{daoLuCancel,daoLuGift,daoLuInvite,daoLuState};
+//# sourceMappingURL=daolu-IPQUNK3H.js.map

@@ -1,0 +1,2 @@
+import{supabase}from"chunk-RCTK5BCQ.js";async function call(fn,args){let{data,error}=await supabase.rpc(fn,args);if(error)throw error;return data}var lxMua=(loai,muc)=>call("p2d_lx_mua",{p_loai:loai,p_muc:muc}),moHop=(id,n)=>call("p2d_mo_hop",{p_id:id,p_n:n}),moHopNv=(id,n)=>call("p2d_mo_hop_nv",{p_id:id,p_n:n}),lxBxh=()=>call("p2d_lx_bxh",{});export{lxBxh,lxMua,moHop,moHopNv};
+//# sourceMappingURL=lua-trai-BB5OLGAL.js.map

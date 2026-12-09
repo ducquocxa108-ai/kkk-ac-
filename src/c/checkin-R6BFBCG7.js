@@ -1,0 +1,2 @@
+import{supabase}from"chunk-RCTK5BCQ.js";var code=e=>(e?.message||"").match(/[a-z_]+/)?.[0]||"net";async function call(fn){let{data:s}=await supabase.auth.getSession();if(!s.session)return{error:"chua_dang_nhap"};let{data,error}=await supabase.rpc(fn);return error?{error:code(error)}:{data}}var checkinState=()=>call("p2d_diem_danh_xem"),checkIn=()=>call("p2d_diem_danh");export{checkIn,checkinState};
+//# sourceMappingURL=checkin-R6BFBCG7.js.map

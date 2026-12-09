@@ -1,0 +1,2 @@
+import{supabase}from"chunk-RCTK5BCQ.js";var code=e=>(e?.message||"").match(/[a-z_]+/)?.[0]||"net";async function rpc(fn,args){let{data,error}=await supabase.rpc(fn,args);if(error)throw new Error(code(error));return data}var suDoState=()=>rpc("p2d_su_do_tt"),suDoInvite=k=>rpc("p2d_su_do_moi",{p_k:k}),suDoLeave=k=>rpc("p2d_su_do_roi",{p_k:k}),suDoTeach=k=>rpc("p2d_su_do_chi_diem",{p_k:k}),suDoBow=()=>rpc("p2d_su_do_hanh_le");export{suDoBow,suDoInvite,suDoLeave,suDoState,suDoTeach};
+//# sourceMappingURL=su-do-2NNXI4Z2.js.map

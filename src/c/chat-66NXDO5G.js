@@ -1,0 +1,2 @@
+import{supabase}from"chunk-RCTK5BCQ.js";async function sendChat(kenh,text){let{data,error}=await supabase.rpc("p2d_gui_chat",{p_kenh:kenh,p_noi_dung:text});if(error)throw error;return data}async function readChat(kenh,after=0){let{data,error}=await supabase.rpc("p2d_doc_chat",{p_kenh:kenh,p_sau:after});if(error)throw error;return data||[]}async function reportChat(id,reason){let{data,error}=await supabase.rpc("p2d_bao_cao_chat",{p_tin:id,p_ly_do:reason});if(error)throw error;return data}export{readChat,reportChat,sendChat};
+//# sourceMappingURL=chat-66NXDO5G.js.map

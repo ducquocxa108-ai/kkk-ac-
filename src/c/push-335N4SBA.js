@@ -1,0 +1,2 @@
+import{rtGot}from"chunk-ZMR3LBXB.js";import{realtimeAuth,supabase}from"chunk-RCTK5BCQ.js";async function listen(topic,onMsg,onStatus){await realtimeAuth();let ch=supabase.channel(topic,{config:{private:!0}});return ch.on("broadcast",{event:"*"},m=>{rtGot(),onMsg(m?.event,m?.payload)}).subscribe(st=>onStatus?.(st)),{live:()=>ch.state==="joined",close:()=>supabase.removeChannel(ch)}}export{listen};
+//# sourceMappingURL=push-335N4SBA.js.map

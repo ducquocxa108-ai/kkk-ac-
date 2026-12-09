@@ -1,0 +1,2 @@
+import{setServerTime}from"chunk-VBHS6VB2.js";import{supabase}from"chunk-RCTK5BCQ.js";async function syncServerTime(timeoutMs=4e3){try{let t0=performance.now(),res=await Promise.race([supabase.rpc("p2d_gio"),new Promise(ok=>setTimeout(()=>ok(null),timeoutMs))]);if(!res||res.error||!res.data)return!1;let ms=Date.parse(res.data);return Number.isFinite(ms)?(setServerTime(ms+(performance.now()-t0)/2),!0):!1}catch{return!1}}export{syncServerTime};
+//# sourceMappingURL=time-M2FO3OZL.js.map

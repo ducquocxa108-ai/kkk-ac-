@@ -1,0 +1,2 @@
+import{supabase}from"chunk-RCTK5BCQ.js";var code=e=>(e?.message||"").match(/[a-z_]+/)?.[0]||"net";async function rpc(fn,args){let{data,error}=await supabase.rpc(fn,args);if(error)throw new Error(code(error));return data}var friendList=()=>rpc("p2d_ban_be_ds"),addFriend=k=>rpc("p2d_ket_ban",{p_k:k}),removeFriend=k=>rpc("p2d_huy_ban",{p_k:k}),visitHouse=k=>rpc("p2d_tham_nha",{p_k:k});export{addFriend,friendList,removeFriend,visitHouse};
+//# sourceMappingURL=friends-HRGKDQEE.js.map

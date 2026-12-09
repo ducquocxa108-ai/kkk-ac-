@@ -1,0 +1,2 @@
+import{supabase}from"chunk-RCTK5BCQ.js";var code=e=>(e?.message||"").match(/[a-z_]+/)?.[0]||"net";async function call(fn){let{data:s}=await supabase.auth.getSession();if(!s.session)return{error:"chua_dang_nhap"};let{data,error}=await supabase.rpc(fn);return error?{error:code(error)}:{data}}var tcXem=()=>call("p2d_tc_xem"),tcXin=()=>call("p2d_tc_xin");export{tcXem,tcXin};
+//# sourceMappingURL=thien-co-KOFRNZRH.js.map

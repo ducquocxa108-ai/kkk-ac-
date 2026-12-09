@@ -1,0 +1,2 @@
+import{supabase}from"chunk-RCTK5BCQ.js";async function settlePvp(){let{data,error}=await supabase.rpc("p2d_pvp_tra");if(error)throw error;return data}async function ltXem(map){let{data,error}=await supabase.rpc("p2d_lt_xem",{p_map:map});if(error)throw error;return Array.isArray(data)?data:[]}async function coThuXem(){let{data,error}=await supabase.rpc("p2d_co_thu_xem");if(error)throw error;return Math.max(0,Number(data?.lk)||0)}export{coThuXem,ltXem,settlePvp};
+//# sourceMappingURL=pvp-MKD6SSPX.js.map
